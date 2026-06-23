@@ -37,3 +37,21 @@
                 navbar.classList.remove('mobile-active');
             });
         });
+      const loginBtn = document.querySelector(".login-btn");
+const loginModal = document.getElementById("loginModal");
+const closeBtn = document.getElementById("closeBtn");
+
+loginBtn.addEventListener("click", (e) => {
+    e.preventDefault();
+    loginModal.style.display = "flex";
+});
+
+closeBtn.addEventListener("click", () => {
+    loginModal.style.display = "none";
+});
+
+window.addEventListener("click", (e) => {
+    if (e.target === loginModal) {
+        loginModal.style.display = "none";
+    }
+});
